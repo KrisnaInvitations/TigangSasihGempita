@@ -109,6 +109,7 @@ body{
     background-color: #e1a978;
 }
 
+
 .font6{
     font-family: 'Tangerine';
     font-size: 4rem;
@@ -138,7 +139,8 @@ body{
 }
 
 .mynavbar .offcanvas {
-    height: 100vh;
+    height: 101vh;
+    width: 30vh;
 }
 
 .mynavbar .navbar-brand, 
